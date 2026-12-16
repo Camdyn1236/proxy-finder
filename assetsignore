@@ -1,0 +1,8 @@
+netlify
+wrangler.toml
+netlify.toml
+node_modules
+package.json
+package-lock.json
+.git
+.gitignore
